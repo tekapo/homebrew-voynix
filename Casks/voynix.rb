@@ -1,6 +1,6 @@
 cask "voynix" do
-  version "0.46.0"
-  sha256 "b74afb21065a332d3c10062b36953c1bb2199c6c7837b6eb68c003f8e1f29906"
+  version "0.46.1"
+  sha256 "7ad38b86524b9920ef83226edcd61f3ff94b217d06b13fdd1366be2c0b1e26b7"
 
   url "https://github.com/tekapo/voynix/releases/download/v#{version}/Voynix_#{version}_aarch64.dmg"
   name "Voynix"
